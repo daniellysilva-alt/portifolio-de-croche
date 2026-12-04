@@ -1,0 +1,16 @@
+Coloque as imagens nesta pasta com os seguintes nomes (exatamente assim):
+
+1.  chaveiro-chapeu-palha.jpg       → Chaveiro chapéu de palha amarelo e vermelho
+2.  peluca-coelha-rosa.jpg          → Coelha lilás com jardineira rosa
+3.  bolsinha-flor.jpg               → Bolsinha branca com flores vermelhas e alça verde
+4.  peluca-natal.jpg                → Boneco natalino branco com chapéu vermelho
+5.  cabeca-personagem.jpg           → Cabeça de personagem preto e branco em andamento
+6.  chaveiro-bola-chenille.jpg      → Bola de chenille colorida na mochila
+7.  chaveiro-camisa-14.jpg          → Camiseta de time número 14 laranja e roxo
+8.  chaveiro-personagem-anime.jpg   → Mini personagem de anime cabelo preto/amarelo
+9.  chaveiro-ratinho.jpg            → Ratinho cinza com cordinha vermelha
+10. chaveiro-volei.jpg              → Bola de vôlei azul e amarelo na mochila
+11. chaveiro-personagem-laranja.jpg → Personagem com cabelo laranja e roupa preta
+12. chaveiro-personagem-azul.jpg    → Personagem com roupa vermelha e cabelo azul/branco
+13. peluca-moranguinho.jpg          → Boneca moranguinho cabelo laranja roupa vermelha
+14. peluca-luffy.jpg                → Monkey D. Luffy com chapéu de palha

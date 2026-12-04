@@ -1,0 +1,929 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Susana Danielly — Amigurumis</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#00bfbf" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Amigurumis" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <meta name="description" content="Pelúcias e chaveiros artesanais feitos à mão por Susana Danielly. Amigurumis personalizados com fio e afeto." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,700&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════
+       PATAS DE FUNDO — 6 cores variadas
+       ══════════════════════════════ -->
+  <div class="bg-deco" aria-hidden="true">
+    <!-- turquesa -->
+    <svg class="bg-paw p1" viewBox="0 0 60 55" fill="none">
+      <ellipse cx="30" cy="38" rx="16" ry="12" fill="#00bfbf" opacity=".18"/>
+      <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#00bfbf" opacity=".18"/>
+      <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#00bfbf" opacity=".18"/>
+      <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#00bfbf" opacity=".18"/>
+    </svg>
+    <!-- coral -->
+    <svg class="bg-paw p2" viewBox="0 0 60 55" fill="none">
+      <ellipse cx="30" cy="38" rx="16" ry="12" fill="#E07B6A" opacity=".18"/>
+      <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#E07B6A" opacity=".18"/>
+      <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#E07B6A" opacity=".18"/>
+      <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#E07B6A" opacity=".18"/>
+    </svg>
+    <!-- lilás -->
+    <svg class="bg-paw p3" viewBox="0 0 60 55" fill="none">
+      <ellipse cx="30" cy="38" rx="16" ry="12" fill="#9B7FD4" opacity=".16"/>
+      <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#9B7FD4" opacity=".16"/>
+      <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#9B7FD4" opacity=".16"/>
+      <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#9B7FD4" opacity=".16"/>
+    </svg>
+    <!-- dourado -->
+    <svg class="bg-paw p4" viewBox="0 0 60 55" fill="none">
+      <ellipse cx="30" cy="38" rx="16" ry="12" fill="#D4A843" opacity=".16"/>
+      <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#D4A843" opacity=".16"/>
+      <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#D4A843" opacity=".16"/>
+      <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#D4A843" opacity=".16"/>
+    </svg>
+    <!-- verde-menta -->
+    <svg class="bg-paw p5" viewBox="0 0 60 55" fill="none">
+      <ellipse cx="30" cy="38" rx="16" ry="12" fill="#2DB89A" opacity=".15"/>
+      <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#2DB89A" opacity=".15"/>
+      <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#2DB89A" opacity=".15"/>
+      <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#2DB89A" opacity=".15"/>
+    </svg>
+    <!-- coral claro -->
+    <svg class="bg-paw p6" viewBox="0 0 60 55" fill="none">
+      <ellipse cx="30" cy="38" rx="16" ry="12" fill="#E07B6A" opacity=".12"/>
+      <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#E07B6A" opacity=".12"/>
+      <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#E07B6A" opacity=".12"/>
+      <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#E07B6A" opacity=".12"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════════
+       HEADER
+       Gato do logo: LILÁS #9B7FD4
+       ══════════════════════════ -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <svg class="logo-cat" viewBox="0 0 36 36" fill="none">
+          <ellipse cx="18" cy="22" rx="12" ry="10" fill="#9B7FD4"/>
+          <polygon points="8,14 5,6 13,12"   fill="#9B7FD4"/>
+          <polygon points="28,14 31,6 23,12"  fill="#9B7FD4"/>
+          <polygon points="9,13 7,8 13,12"    fill="#7B5FB4"/>
+          <polygon points="27,13 29,8 23,12"  fill="#7B5FB4"/>
+          <ellipse cx="13" cy="21" rx="2.5" ry="3"  fill="#0d1818"/>
+          <ellipse cx="23" cy="21" rx="2.5" ry="3"  fill="#0d1818"/>
+          <circle  cx="13.8" cy="20" r="0.9" fill="white"/>
+          <circle  cx="23.8" cy="20" r="0.9" fill="white"/>
+          <ellipse cx="18" cy="25" rx="2" ry="1.4"  fill="#7B5FB4"/>
+          <line x1="10" y1="24" x2="16" y2="25.5" stroke="#0d1818" stroke-width="0.9" stroke-linecap="round"/>
+          <line x1="10" y1="26" x2="16" y2="26"   stroke="#0d1818" stroke-width="0.9" stroke-linecap="round"/>
+          <line x1="26" y1="24" x2="20" y2="25.5" stroke="#0d1818" stroke-width="0.9" stroke-linecap="round"/>
+          <line x1="26" y1="26" x2="20" y2="26"   stroke="#0d1818" stroke-width="0.9" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Susana Danielly</span>
+      </div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#pecas">Peças</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#precos">Preços</a>
+        <a href="#cuidados">Cuidados</a>
+        <a href="#encomendas">Encomendas</a>
+        <a href="#contato" class="btn-nav">Contato</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════
+       HERO
+       Gato sentado: CORAL #E07B6A
+       Novelo: TURQUESA #00bfbf
+       Patas flutuantes: lilás · dourado · coral
+       ══════════════════════════ -->
+  <section class="hero">
+
+    <svg class="hero-blob" viewBox="0 0 700 600" fill="none" aria-hidden="true">
+      <path d="M560,80 C650,160 680,340 600,440 C520,540 340,580 200,540 C60,500 -20,360 20,220 C60,80 200,0 360,0 C460,0 530,40 560,80Z" fill="#00bfbf" opacity="0.1"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <svg viewBox="0 0 16 16" fill="none" width="14">
+          <path d="M8 1l1.8 3.6L14 5.3l-3 2.9.7 4.1L8 10.3l-3.7 2 .7-4.1L2 5.3l4.2-.7L8 1Z" fill="#D4A843"/>
+        </svg>
+        Feito à mão com amor
+      </div>
+      <h1>Fios que<br/>viram <em>afeto</em></h1>
+      <p class="hero-sub">
+        Amigurumis artesanais — pelúcias colecionáveis e chaveiros
+        personalizados, cada ponto feito com carinho e materiais de
+        alta qualidade.
+      </p>
+      <div class="hero-btns">
+        <a href="#precos" class="btn-primary">Ver Preços</a>
+        <a href="#contato" class="btn-outline">Fazer Pedido</a>
+      </div>
+    </div>
+
+    <div class="hero-ilu" aria-hidden="true">
+
+      <!-- Novelo turquesa -->
+      <svg class="yarn-svg" viewBox="0 0 200 200" fill="none">
+        <circle cx="100" cy="100" r="90" fill="#00bfbf"/>
+        <circle cx="100" cy="100" r="90" fill="url(#yarngrad)" opacity="0.6"/>
+        <path d="M20,100 Q60,30 100,100 Q140,170 180,100"  stroke="white" stroke-width="6" fill="none" opacity="0.3" stroke-linecap="round"/>
+        <path d="M30,70  Q80,110 100,100 Q120,90 170,130"  stroke="white" stroke-width="5" fill="none" opacity="0.25" stroke-linecap="round"/>
+        <path d="M25,130 Q70,80  110,105 Q150,130 175,70"  stroke="white" stroke-width="4" fill="none" opacity="0.2"  stroke-linecap="round"/>
+        <defs>
+          <radialGradient id="yarngrad" cx="35%" cy="35%">
+            <stop offset="0%"   stop-color="white"   stop-opacity="0.4"/>
+            <stop offset="100%" stop-color="#005f5f"  stop-opacity="0.2"/>
+          </radialGradient>
+        </defs>
+      </svg>
+
+      <!-- Gato sentado CORAL -->
+      <svg class="cat-sit" viewBox="0 0 180 240" fill="none">
+        <ellipse cx="90" cy="175" rx="55" ry="50" fill="#E07B6A"/>
+        <ellipse cx="90" cy="105" rx="52" ry="48" fill="#E07B6A"/>
+        <polygon points="50,70 36,30 72,65"   fill="#E07B6A"/>
+        <polygon points="130,70 144,30 108,65" fill="#E07B6A"/>
+        <polygon points="52,68 42,40 68,63"    fill="#B85A4A" opacity="0.7"/>
+        <polygon points="128,68 138,40 112,63" fill="#B85A4A" opacity="0.7"/>
+        <!-- olhos felizes -->
+        <path d="M72,100 Q78,94 84,100"  stroke="#1a0a08" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <path d="M96,100 Q102,94 108,100" stroke="#1a0a08" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <!-- bochechas -->
+        <ellipse cx="70"  cy="112" rx="10" ry="6" fill="#ff9e8e" opacity="0.35"/>
+        <ellipse cx="110" cy="112" rx="10" ry="6" fill="#ff9e8e" opacity="0.35"/>
+        <!-- nariz -->
+        <ellipse cx="90" cy="113" rx="6" ry="4.5" fill="#B85A4A"/>
+        <!-- boca -->
+        <path d="M84,118 Q90,126 96,118" stroke="#8a3a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <!-- bigodes -->
+        <line x1="40"  y1="110" x2="82" y2="114" stroke="#1a0a08" stroke-width="1.8" stroke-linecap="round" opacity="0.4"/>
+        <line x1="38"  y1="120" x2="82" y2="118" stroke="#1a0a08" stroke-width="1.8" stroke-linecap="round" opacity="0.4"/>
+        <line x1="140" y1="110" x2="98" y2="114" stroke="#1a0a08" stroke-width="1.8" stroke-linecap="round" opacity="0.4"/>
+        <line x1="142" y1="120" x2="98" y2="118" stroke="#1a0a08" stroke-width="1.8" stroke-linecap="round" opacity="0.4"/>
+        <!-- patas e cauda -->
+        <ellipse cx="62"  cy="218" rx="20" ry="12" fill="#E07B6A"/>
+        <ellipse cx="118" cy="218" rx="20" ry="12" fill="#E07B6A"/>
+        <path d="M140,195 Q185,160 165,215 Q155,230 140,220" fill="#E07B6A"/>
+        <!-- listras douradas -->
+        <path d="M70,145 Q90,138 110,145" stroke="#D4A843" stroke-width="3" fill="none" opacity="0.6"/>
+        <path d="M65,158 Q90,150 115,158" stroke="#D4A843" stroke-width="3" fill="none" opacity="0.6"/>
+        <path d="M68,170 Q90,163 112,170" stroke="#D4A843" stroke-width="2.5" fill="none" opacity="0.4"/>
+      </svg>
+
+      <!-- patas flutuantes: lilás · dourado · coral -->
+      <svg class="float-paw fp1" viewBox="0 0 60 55" fill="none">
+        <ellipse cx="30" cy="38" rx="16" ry="12" fill="#9B7FD4"/>
+        <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#9B7FD4"/>
+        <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#9B7FD4"/>
+        <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#9B7FD4"/>
+      </svg>
+      <svg class="float-paw fp2" viewBox="0 0 60 55" fill="none">
+        <ellipse cx="30" cy="38" rx="16" ry="12" fill="#D4A843"/>
+        <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#D4A843"/>
+        <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#D4A843"/>
+        <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#D4A843"/>
+      </svg>
+      <svg class="float-paw fp3" viewBox="0 0 60 55" fill="none">
+        <ellipse cx="30" cy="38" rx="16" ry="12" fill="#E07B6A"/>
+        <ellipse cx="14" cy="20" rx="7"  ry="8"  fill="#E07B6A"/>
+        <ellipse cx="30" cy="16" rx="7"  ry="8"  fill="#E07B6A"/>
+        <ellipse cx="46" cy="20" rx="7"  ry="8"  fill="#E07B6A"/>
+      </svg>
+    </div>
+
+    <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 L1440,90 L0,90Z" fill="#111f1f"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════════════════
+       SOBRE
+       Gato artesão: DOURADO #D4A843
+       Novelo na mão: CORAL #E07B6A
+       Blob de fundo: lilás
+       ══════════════════════════ -->
+  <section id="sobre" class="section sobre">
+    <div class="container">
+      <div class="section-pill terracota">🧸 Sobre Mim</div>
+      <div class="sobre-wrap">
+
+        <div class="sobre-ilu" aria-hidden="true">
+          <!-- blob fundo lilás -->
+          <svg class="sobre-blob-bg" viewBox="0 0 320 320" fill="none">
+            <path d="M160,20 C240,20 300,80 300,160 C300,240 240,300 160,300 C80,300 20,240 20,160 C20,80 80,20 160,20Z" fill="#9B7FD4" opacity="0.14"/>
+          </svg>
+
+          <!-- Gato artesão DOURADO -->
+          <svg viewBox="0 0 200 220" fill="none" width="200">
+            <ellipse cx="100" cy="155" rx="60" ry="52" fill="#D4A843"/>
+            <ellipse cx="100" cy="92"  rx="54" ry="50" fill="#D4A843"/>
+            <polygon points="55,56 40,18 76,52"   fill="#D4A843"/>
+            <polygon points="145,56 160,18 124,52" fill="#D4A843"/>
+            <polygon points="58,54 46,24 72,50"    fill="#A87E28" opacity="0.7"/>
+            <polygon points="142,54 154,24 128,50" fill="#A87E28" opacity="0.7"/>
+            <!-- olhos expressivos -->
+            <ellipse cx="82"  cy="88" rx="10" ry="12" fill="white"/>
+            <ellipse cx="118" cy="88" rx="10" ry="12" fill="white"/>
+            <ellipse cx="84"  cy="90" rx="6"  ry="8"  fill="#0d1818"/>
+            <ellipse cx="120" cy="90" rx="6"  ry="8"  fill="#0d1818"/>
+            <circle  cx="86"  cy="87" r="2.5" fill="white"/>
+            <circle  cx="122" cy="87" r="2.5" fill="white"/>
+            <!-- bochechas -->
+            <ellipse cx="66"  cy="98" rx="10" ry="6" fill="#ff9e8e" opacity="0.3"/>
+            <ellipse cx="134" cy="98" rx="10" ry="6" fill="#ff9e8e" opacity="0.3"/>
+            <!-- nariz -->
+            <ellipse cx="100" cy="103" rx="7" ry="5" fill="#A87E28"/>
+            <!-- boca -->
+            <path d="M93,109 Q100,118 107,109" stroke="#7a5a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- bigodes -->
+            <line x1="38"  y1="100" x2="91"  y2="104" stroke="#0d1818" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+            <line x1="36"  y1="110" x2="91"  y2="108" stroke="#0d1818" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+            <line x1="162" y1="100" x2="109" y2="104" stroke="#0d1818" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+            <line x1="164" y1="110" x2="109" y2="108" stroke="#0d1818" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+            <!-- braços -->
+            <path d="M48,160 Q30,175 50,195"  stroke="#D4A843" stroke-width="18" fill="none" stroke-linecap="round"/>
+            <path d="M152,160 Q170,175 150,195" stroke="#D4A843" stroke-width="18" fill="none" stroke-linecap="round"/>
+            <!-- novelo coral na mão -->
+            <circle cx="100" cy="198" r="22" fill="#E07B6A"/>
+            <path d="M80,190 Q100,178 120,190"  stroke="white" stroke-width="3"   fill="none" opacity="0.4" stroke-linecap="round"/>
+            <path d="M78,200 Q100,192 122,200"  stroke="white" stroke-width="2.5" fill="none" opacity="0.3" stroke-linecap="round"/>
+            <path d="M82,210 Q100,205 118,210"  stroke="white" stroke-width="2"   fill="none" opacity="0.25" stroke-linecap="round"/>
+            <!-- listras turquesa -->
+            <path d="M68,135 Q100,128 132,135" stroke="#00bfbf" stroke-width="2.5" fill="none" opacity="0.4"/>
+            <path d="M65,148 Q100,140 135,148" stroke="#00bfbf" stroke-width="2"   fill="none" opacity="0.3"/>
+          </svg>
+        </div>
+
+        <div class="sobre-text">
+          <h2>Olá! Eu sou a<br/><span class="txt-terracota">Susana Danielly</span> 🐱</h2>
+          <p>
+            Sou artesã especializada em amigurumis — transformando fios em afeto
+            através de pelúcias colecionáveis e chaveiros personalizados.
+            Cada ponto é feito <strong>à mão</strong>, com materiais de alta qualidade
+            e foco total na <strong>segurança</strong> e no acabamento de cada peça.
+          </p>
+          <div class="badges">
+            <span class="badge badge-orange">✋ 100% Artesanal</span>
+            <span class="badge badge-green">🛡️ Seguro para bebês</span>
+            <span class="badge badge-yellow">🎨 Personalizável</span>
+            <span class="badge badge-purple">🐱 Feito com amor</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <svg class="wave-bottom" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z" fill="#162828"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════════════════
+       TIPOS DE PEÇAS
+       ══════════════════════════ -->
+  <section id="pecas" class="section pecas">
+    <div class="container">
+      <div class="section-pill green">🧺 O que eu confecciono</div>
+      <h2 class="section-title">Tipos de Peças</h2>
+      <div class="cards-grid">
+
+        <div class="card card-orange">
+          <div class="card-deco" aria-hidden="true"></div>
+          <div class="card-icon-wrap orange">🧸</div>
+          <h3>Pelúcias &amp; Amigurumis</h3>
+          <p>Bichinhos, personagens, bonecas e criaturas únicas em fio chenille
+          ou lã com enchimento de fibra siliconada antialérgica.</p>
+          <ul class="card-list">
+            <li>Olhos e fuças com travas de segurança</li>
+            <li>Cores personalizáveis sob consulta</li>
+            <li>Do tamanho mini ao gigante</li>
+          </ul>
+        </div>
+
+        <div class="card card-green">
+          <div class="card-deco" aria-hidden="true"></div>
+          <div class="card-icon-wrap green">🔑</div>
+          <h3>Chaveiros Artesanais</h3>
+          <p>Mini amigurumis para bolsa, zíper ou mochila. Acabamento com
+          cordinha de crochê — sem argola metálica.</p>
+          <ul class="card-list">
+            <li>Lembrancinhas de maternidade e aniversário</li>
+            <li>Mimo corporativo</li>
+            <li>Descontos para grandes quantidades</li>
+          </ul>
+        </div>
+
+        <div class="card card-yellow">
+          <div class="card-deco" aria-hidden="true"></div>
+          <div class="card-icon-wrap yellow">🎁</div>
+          <h3>Encomendas Personalizadas</h3>
+          <p>Personagem especial em mente? Trago qualquer ideia para o crochê:
+          pets, heróis, animes, santinhas e muito mais.</p>
+          <ul class="card-list">
+            <li>Envie referência de imagem</li>
+            <li>Cores e tamanho sob medida</li>
+            <li>Peça exclusiva e única</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════
+       GALERIA DE PROJETOS
+       ══════════════════════════ -->
+  <section id="galeria" class="section galeria">
+    <div class="container">
+      <div class="section-pill terracota">📸 Meus Trabalhos</div>
+      <h2 class="section-title">Projetos que já saíram das minhas mãos</h2>
+
+      <!-- Filtros -->
+      <div class="galeria-filtros">
+        <button class="filtro active" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="peluca">🧸 Pelúcias</button>
+        <button class="filtro" data-filtro="chaveiro">🔑 Chaveiros</button>
+      </div>
+
+      <div class="galeria-grid">
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-18.jpg" alt="Chaveiro chapéu de palha em amarelo e vermelho" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Chapéu de Palha</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-04.jpg" alt="Amigurumi coelha lilás com roupinha rosa" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Coelha com Jardineira</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-01.jpg" alt="Bolsinha de crochê branca com flores vermelhas" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Bolsinha com Flores</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-02.jpg" alt="Amigurumi natalino branco com chapéu vermelho e cachecol verde" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Boneco Natalino</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-03.jpg" alt="Cabeça de amigurumi personagem em andamento" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Personagem em Construção</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-05.jpg" alt="Chaveiro bola de crochê colorido na mochila" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Bolinha Chenille</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-06.jpg" alt="Chaveiro camiseta de time personalizada" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Camiseta Personalizada</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-07.jpg" alt="Chaveiro mini personagem de anime" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Personagem Anime</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-08.jpg" alt="Chaveiro ratinho com cordinha" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Ratinho</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-09.jpg" alt="Chaveiro bola de vôlei azul e amarelo" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Bola de Vôlei</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-10.jpg" alt="Chaveiro personagem com cabelo laranja" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Personagem Cabelo Laranja</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-11.jpg" alt="Chaveiro personagem com roupa vermelha e cabelo azul" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Personagem Cabelo Azul</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-19.jpg" alt="Amigurumi boneca moranguinho com cabelo laranja e roupa vermelha" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Boneca Moranguinho</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-20.jpg" alt="Amigurumi Monkey D. Luffy de One Piece com chapéu de palha" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Monkey D. Luffy</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-12.jpg" alt="Projeto artesanal de crochê" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Peça Especial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-13.jpg" alt="Projeto artesanal de crochê" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Peça Especial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-14.jpg" alt="Projeto artesanal de crochê" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Peça Especial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-15.jpg" alt="Projeto artesanal de crochê" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Peça Especial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="peluca">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-16.jpg" alt="Projeto artesanal de crochê" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag peluca-tag">🧸 Pelúcia</span>
+              <p>Peça Especial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="chaveiro">
+          <div class="galeria-img-wrap">
+            <img src="imagens/foto-17.jpg" alt="Projeto artesanal de crochê" loading="lazy"/>
+            <div class="galeria-overlay">
+              <span class="galeria-tag chaveiro-tag">🔑 Chaveiro</span>
+              <p>Peça Especial</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- fim galeria-grid -->
+    </div>
+    <svg class="wave-bottom" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z" fill="#111f1f"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════════════════
+       PREÇOS
+       ══════════════════════════ -->
+  <section id="precos" class="section precos">
+    <div class="container">
+      <div class="section-pill terracota">📋 Fichas Técnicas</div>
+      <h2 class="section-title">Tabela de Valores</h2>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="pelucas">🧸 Pelúcias</button>
+        <button class="tab" data-tab="chaveiros">🔑 Chaveiros</button>
+      </div>
+
+      <!-- TAB PELÚCIAS -->
+      <div id="tab-pelucas" class="tab-content active">
+        <div class="tab-info">
+          <strong>Materiais:</strong> Fio chenille ou lã · Enchimento de fibra siliconada antialérgica<br/>
+          <strong>Segurança:</strong> Olhos e fuças com travas — 100% seguros para bebês e crianças<br/>
+          <strong>Personalização:</strong> Cores do corpo e dos acessórios podem ser alteradas sob consulta
+        </div>
+        <div class="price-grid">
+
+          <div class="price-card">
+            <div class="price-cat-deco" aria-hidden="true">🐾</div>
+            <div class="price-size">Pequeno</div>
+            <div class="price-cm">Até 15 cm</div>
+            <div class="price-row">
+              <div class="price-tier">
+                <span class="tier-label">Simples</span>
+                <span class="tier-price coral">R$&nbsp;35</span>
+                <span class="tier-examples">Mini polvos, bichinhos esféricos, lembrancinhas</span>
+              </div>
+              <div class="price-divider"></div>
+              <div class="price-tier">
+                <span class="tier-label">Complexo</span>
+                <span class="tier-price coral">R$&nbsp;50</span>
+                <span class="tier-examples">Personagem com detalhes de roupa ou cabelo minúsculo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card highlight-card">
+            <div class="price-badge">⭐ Popular</div>
+            <div class="price-cat-deco" aria-hidden="true">🐱</div>
+            <div class="price-size">Médio</div>
+            <div class="price-cm">16 cm – 25 cm</div>
+            <div class="price-row">
+              <div class="price-tier">
+                <span class="tier-label">Simples</span>
+                <span class="tier-price coral">R$&nbsp;90</span>
+                <span class="tier-examples">Ursos, coelhos tradicionais, sem roupinhas costuradas</span>
+              </div>
+              <div class="price-divider"></div>
+              <div class="price-tier">
+                <span class="tier-label">Complexo</span>
+                <span class="tier-price coral">R$&nbsp;150</span>
+                <span class="tier-examples">Bonecas personalizadas, heróis, animes, articulações</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-cat-deco" aria-hidden="true">🐈</div>
+            <div class="price-size">Grande</div>
+            <div class="price-cm">26 cm – 35 cm</div>
+            <div class="price-row">
+              <div class="price-tier">
+                <span class="tier-label">Simples</span>
+                <span class="tier-price mint">R$&nbsp;200</span>
+                <span class="tier-examples">Dinossauros, ursos grandes com pontos simples</span>
+              </div>
+              <div class="price-divider"></div>
+              <div class="price-tier">
+                <span class="tier-label">Complexo</span>
+                <span class="tier-price mint">R$&nbsp;290</span>
+                <span class="tier-examples">Santinhas, bonecas com vestidos trocáveis, personagens com mantos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card price-card-giant">
+            <div class="price-cat-deco" aria-hidden="true">🧶</div>
+            <div class="price-size">Gigante</div>
+            <div class="price-cm">Acima de 40 cm</div>
+            <div class="price-row price-row-single">
+              <div class="price-tier">
+                <span class="tier-label">A partir de</span>
+                <span class="tier-price gold">R$&nbsp;350</span>
+                <span class="tier-examples">⚠️ Peças nesse tamanho consomem muitos novelos e muita fibra. O valor sobe conforme o material, que pode ultrapassar R$&nbsp;100,00 só em insumos.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TAB CHAVEIROS -->
+      <div id="tab-chaveiros" class="tab-content">
+        <div class="tab-info">
+          <strong>Acabamento:</strong> Cordinha de crochê (sem argola metálica)<br/>
+          <strong>Diferencial:</strong> Ideal para lembrancinhas de maternidade, aniversário ou mimo corporativo — descontos para grandes quantidades
+        </div>
+        <div class="price-grid price-grid-3">
+
+          <div class="price-card">
+            <div class="price-cat-deco" aria-hidden="true">🐾</div>
+            <div class="price-size">Mini</div>
+            <div class="price-cm">5 cm – 8 cm</div>
+            <div class="price-row price-row-single">
+              <div class="price-tier">
+                <span class="tier-price mint">R$&nbsp;25</span>
+                <span class="tier-examples">Corações, estrelas, mini polvos, rostinhos de bichinhos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card highlight-card">
+            <div class="price-badge">⭐ Popular</div>
+            <div class="price-cat-deco" aria-hidden="true">🐱</div>
+            <div class="price-size">Padrão</div>
+            <div class="price-cm">9 cm – 12 cm</div>
+            <div class="price-row price-row-single">
+              <div class="price-tier">
+                <span class="tier-price coral">R$&nbsp;35</span>
+                <span class="tier-examples">Ursinhos, gatinhos, coelhos com corpo completo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-cat-deco" aria-hidden="true">😺</div>
+            <div class="price-size">Grande</div>
+            <div class="price-cm">13 cm – 15 cm</div>
+            <div class="price-row price-row-single">
+              <div class="price-tier">
+                <span class="tier-price purple">R$&nbsp;50</span>
+                <span class="tier-examples">Personagens ou bichinhos maiores e mais detalhados</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <svg class="wave-bottom" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,0 1080,80 1440,40 L1440,80 L0,80Z" fill="#162828"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════════════════
+       CUIDADOS
+       ══════════════════════════ -->
+  <section id="cuidados" class="section cuidados">
+    <div class="container">
+      <div class="section-pill green">🧺 Cuidados e Lavagem</div>
+      <h2 class="section-title">Para durar por anos</h2>
+      <div class="care-grid">
+        <div class="care-item">
+          <div class="care-blob coral"></div>
+          <div class="care-icon">🫧</div>
+          <h4>Lavar à mão</h4>
+          <p>Use sabão neutro e água fria ou morna.</p>
+        </div>
+        <div class="care-item">
+          <div class="care-blob mint"></div>
+          <div class="care-icon">🤲</div>
+          <h4>Sem torcer</h4>
+          <p>Aperte suavemente para retirar o excesso de água. Não esfregue.</p>
+        </div>
+        <div class="care-item">
+          <div class="care-blob gold"></div>
+          <div class="care-icon">🌿</div>
+          <h4>Secar à sombra</h4>
+          <p>Seque na horizontal. Não pendure pelas orelhas ou pernas.</p>
+        </div>
+        <div class="care-item">
+          <div class="care-blob purple"></div>
+          <div class="care-icon">🚫</div>
+          <h4>Sem alvejante</h4>
+          <p>Não use alvejantes nem centrifugue na máquina.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════
+       ENCOMENDAS
+       ══════════════════════════ -->
+  <section id="encomendas" class="section encomendas">
+    <div class="container">
+      <div class="section-pill terracota">🛍️ Como Funciona?</div>
+      <h2 class="section-title">Fazer um pedido é simples</h2>
+      <div class="steps">
+
+        <div class="step">
+          <div class="step-num coral">1</div>
+          <div class="step-icon">🧸</div>
+          <h4>Escolha sua peça</h4>
+          <p>Veja a tabela ou envie uma referência de imagem para uma peça personalizada.</p>
+        </div>
+
+        <svg class="step-arrow" viewBox="0 0 60 24" fill="none" width="48" aria-hidden="true">
+          <path d="M4,12 Q20,4 36,12 Q48,18 56,12" stroke="#D4A843" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="4 3"/>
+          <polygon points="52,8 60,12 52,16" fill="#D4A843"/>
+        </svg>
+
+        <div class="step">
+          <div class="step-num mint">2</div>
+          <div class="step-icon">💳</div>
+          <h4>Confirme o pagamento</h4>
+          <p>Aceito <strong>Pix</strong> e <strong>Cartão de Crédito</strong> (com acréscimo). A produção começa após a confirmação.</p>
+        </div>
+
+        <svg class="step-arrow" viewBox="0 0 60 24" fill="none" width="48" aria-hidden="true">
+          <path d="M4,12 Q20,4 36,12 Q48,18 56,12" stroke="#9B7FD4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="4 3"/>
+          <polygon points="52,8 60,12 52,16" fill="#9B7FD4"/>
+        </svg>
+
+        <div class="step">
+          <div class="step-num gold">3</div>
+          <div class="step-icon">🐱</div>
+          <h4>Aguarde com amor</h4>
+          <p>Prazo de <strong>2 a 3 dias úteis</strong> após confirmação, dependendo da complexidade e da fila de espera.</p>
+        </div>
+
+      </div>
+    </div>
+    <svg class="wave-bottom" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z" fill="#1c3030"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════════════════
+       CONTATO
+       Gato: VERDE-MENTA #2DB89A
+       ══════════════════════════ -->
+  <section id="contato" class="section contato">
+    <div class="container">
+      <div class="section-pill green">✉️ Contato &amp; Pedidos</div>
+      <h2 class="section-title">Vamos criar juntos? 🐾</h2>
+      <p class="contato-sub">Gostou de alguma peça ou quer criar um projeto exclusivo? Entre em contato:</p>
+
+      <div class="contato-wrap">
+        <div class="contato-cards">
+          <a href="https://wa.me/5568992342371" target="_blank" rel="noopener" class="contato-card wpp">
+            <div class="contato-icon-wrap wpp-ic">
+              <svg viewBox="0 0 24 24" fill="white" width="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.56 4.14 1.535 5.874L.057 23.5l5.78-1.516A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.65-.494-5.19-1.361l-.37-.22-3.433.9.916-3.342-.242-.384A9.95 9.95 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </div>
+            <div class="contato-info">
+              <span class="contato-label">WhatsApp</span>
+              <span class="contato-value">(68) 99234‑2371</span>
+            </div>
+            <span class="contato-arrow">→</span>
+          </a>
+
+          <a href="https://instagram.com/_.dani_silva._" target="_blank" rel="noopener" class="contato-card insta">
+            <div class="contato-icon-wrap insta-ic">
+              <svg viewBox="0 0 24 24" fill="white" width="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </div>
+            <div class="contato-info">
+              <span class="contato-label">Instagram</span>
+              <span class="contato-value">@_.dani_silva._</span>
+            </div>
+            <span class="contato-arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Gato contato VERDE-MENTA -->
+        <div class="contato-ilu" aria-hidden="true">
+          <svg viewBox="0 0 160 180" fill="none" width="160">
+            <ellipse cx="80"  cy="140" rx="50" ry="35" fill="#2DB89A"/>
+            <ellipse cx="80"  cy="85"  rx="48" ry="44" fill="#2DB89A"/>
+            <polygon points="44,54 30,18 66,50"   fill="#2DB89A"/>
+            <polygon points="116,54 130,18 94,50"  fill="#2DB89A"/>
+            <polygon points="47,52 36,24 63,48"    fill="#1a8a70" opacity="0.6"/>
+            <polygon points="113,52 124,24 97,48"  fill="#1a8a70" opacity="0.6"/>
+            <!-- olhos piscando -->
+            <path d="M62,80 Q68,74 74,80"  stroke="#0d2a2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M86,80 Q92,74 98,80"  stroke="#0d2a2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- bochechas -->
+            <ellipse cx="60"  cy="90" rx="10" ry="6" fill="#ff9e8e" opacity="0.3"/>
+            <ellipse cx="100" cy="90" rx="10" ry="6" fill="#ff9e8e" opacity="0.3"/>
+            <!-- nariz -->
+            <ellipse cx="80" cy="93" rx="6" ry="4" fill="#1a8a70"/>
+            <!-- boca -->
+            <path d="M74,98 Q80,106 86,98" stroke="#0d5a40" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- bigodes -->
+            <line x1="30"  y1="88" x2="72" y2="93" stroke="#0d2a2a" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+            <line x1="28"  y1="97" x2="72" y2="97" stroke="#0d2a2a" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+            <line x1="130" y1="88" x2="88" y2="93" stroke="#0d2a2a" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+            <line x1="132" y1="97" x2="88" y2="97" stroke="#0d2a2a" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+            <!-- patas -->
+            <ellipse cx="55"  cy="168" rx="18" ry="10" fill="#2DB89A"/>
+            <ellipse cx="105" cy="168" rx="18" ry="10" fill="#2DB89A"/>
+            <!-- cauda -->
+            <path d="M128,148 Q158,120 142,168 Q136,178 128,170" fill="#2DB89A"/>
+            <!-- listras lilás -->
+            <path d="M55,120 Q80,113 105,120" stroke="#9B7FD4" stroke-width="2.5" fill="none" opacity="0.5"/>
+            <path d="M52,132 Q80,124 108,132" stroke="#9B7FD4" stroke-width="2"   fill="none" opacity="0.4"/>
+            <!-- envelope -->
+            <rect x="58" y="118" width="44" height="30" rx="4" fill="white" opacity="0.15"/>
+            <path d="M58,122 L80,135 L102,122" stroke="white" stroke-width="1.8" fill="none" opacity="0.5"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════
+       FOOTER
+       ══════════════════════════ -->
+  <footer>
+    <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,0 L0,0Z" fill="#1c3030"/>
+    </svg>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <!-- mini gato footer: lilás -->
+        <svg viewBox="0 0 36 36" fill="none" width="30">
+          <ellipse cx="18" cy="22" rx="12" ry="10" fill="#9B7FD4"/>
+          <polygon points="8,14 5,6 13,12"   fill="#9B7FD4"/>
+          <polygon points="28,14 31,6 23,12"  fill="#9B7FD4"/>
+          <polygon points="9,13 7,8 13,12"    fill="#7B5FB4"/>
+          <polygon points="27,13 29,8 23,12"  fill="#7B5FB4"/>
+          <ellipse cx="13" cy="21" rx="2.5" ry="3"  fill="#0d1818"/>
+          <ellipse cx="23" cy="21" rx="2.5" ry="3"  fill="#0d1818"/>
+          <circle  cx="13.8" cy="20" r="0.9" fill="white"/>
+          <circle  cx="23.8" cy="20" r="0.9" fill="white"/>
+        </svg>
+        <span>Susana Danielly — Amigurumis</span>
+      </div>
+      <p class="footer-sub">Feito à mão, com fio e afeto 🧶</p>
+      <!-- patas: coral · turquesa · dourado · lilás -->
+      <div class="footer-paws">
+        <svg viewBox="0 0 60 55" fill="none" width="34"><ellipse cx="30" cy="38" rx="16" ry="12" fill="#E07B6A" opacity=".4"/><ellipse cx="14" cy="20" rx="7" ry="8" fill="#E07B6A" opacity=".4"/><ellipse cx="30" cy="16" rx="7" ry="8" fill="#E07B6A" opacity=".4"/><ellipse cx="46" cy="20" rx="7" ry="8" fill="#E07B6A" opacity=".4"/></svg>
+        <svg viewBox="0 0 60 55" fill="none" width="34"><ellipse cx="30" cy="38" rx="16" ry="12" fill="#00bfbf" opacity=".4"/><ellipse cx="14" cy="20" rx="7" ry="8" fill="#00bfbf" opacity=".4"/><ellipse cx="30" cy="16" rx="7" ry="8" fill="#00bfbf" opacity=".4"/><ellipse cx="46" cy="20" rx="7" ry="8" fill="#00bfbf" opacity=".4"/></svg>
+        <svg viewBox="0 0 60 55" fill="none" width="34"><ellipse cx="30" cy="38" rx="16" ry="12" fill="#D4A843" opacity=".4"/><ellipse cx="14" cy="20" rx="7" ry="8" fill="#D4A843" opacity=".4"/><ellipse cx="30" cy="16" rx="7" ry="8" fill="#D4A843" opacity=".4"/><ellipse cx="46" cy="20" rx="7" ry="8" fill="#D4A843" opacity=".4"/></svg>
+        <svg viewBox="0 0 60 55" fill="none" width="34"><ellipse cx="30" cy="38" rx="16" ry="12" fill="#9B7FD4" opacity=".4"/><ellipse cx="14" cy="20" rx="7" ry="8" fill="#9B7FD4" opacity=".4"/><ellipse cx="30" cy="16" rx="7" ry="8" fill="#9B7FD4" opacity=".4"/><ellipse cx="46" cy="20" rx="7" ry="8" fill="#9B7FD4" opacity=".4"/></svg>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .catch(() => navigator.serviceWorker.register('sw.js'));
+      });
+    }
+  </script>
+</body>
+</html>
+
+

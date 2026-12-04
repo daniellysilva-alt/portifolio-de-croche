@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fundo redondo turquesa escuro -->
+  <rect width="512" height="512" rx="96" fill="#0d1a1a"/>
+  <!-- Círculo turquesa -->
+  <circle cx="256" cy="256" r="200" fill="#00bfbf" opacity="0.15"/>
+  <circle cx="256" cy="256" r="160" fill="#00bfbf" opacity="0.2"/>
+  <!-- Rosto do gato -->
+  <!-- Cabeça -->
+  <circle cx="256" cy="270" r="130" fill="#00a3a3"/>
+  <!-- Orelhas -->
+  <polygon points="150,175 120,90 210,155" fill="#00a3a3"/>
+  <polygon points="362,175 392,90 302,155" fill="#00a3a3"/>
+  <!-- Orelhas internas -->
+  <polygon points="155,170 135,110 200,158" fill="#007070"/>
+  <polygon points="357,170 377,110 312,158" fill="#007070"/>
+  <!-- Olhos -->
+  <ellipse cx="210" cy="255" rx="28" ry="32" fill="#0d1a1a"/>
+  <ellipse cx="302" cy="255" rx="28" ry="32" fill="#0d1a1a"/>
+  <!-- Brilho nos olhos -->
+  <circle cx="220" cy="245" r="8" fill="white" opacity="0.9"/>
+  <circle cx="312" cy="245" r="8" fill="white" opacity="0.9"/>
+  <!-- Nariz -->
+  <ellipse cx="256" cy="295" rx="14" ry="10" fill="#005f5f"/>
+  <!-- Bigodes esquerda -->
+  <line x1="150" y1="290" x2="235" y2="300" stroke="#003c3c" stroke-width="4" stroke-linecap="round"/>
+  <line x1="145" y1="308" x2="232" y2="308" stroke="#003c3c" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bigodes direita -->
+  <line x1="362" y1="290" x2="277" y2="300" stroke="#003c3c" stroke-width="4" stroke-linecap="round"/>
+  <line x1="367" y1="308" x2="280" y2="308" stroke="#003c3c" stroke-width="4" stroke-linecap="round"/>
+  <!-- Boca -->
+  <path d="M 243 310 Q 256 328 269 310" stroke="#003c3c" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Novelo de lã (decorativo) -->
+  <circle cx="256" cy="420" r="40" fill="#007070" opacity="0.6"/>
+  <text x="256" y="432" font-size="40" text-anchor="middle" fill="white" opacity="0.8">🧶</text>
+</svg>

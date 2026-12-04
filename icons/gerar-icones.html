@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Gerar Ícones PWA</title>
+  <style>
+    body { font-family: sans-serif; background: #111; color: #eee; padding: 32px; }
+    h2 { color: #00bfbf; }
+    .btn {
+      background: #00bfbf; color: #0d1a1a; border: none;
+      padding: 12px 24px; border-radius: 8px; font-size: 1rem;
+      font-weight: bold; cursor: pointer; margin: 8px 4px;
+    }
+    canvas { display: none; }
+    p { color: #9ecece; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h2>🐱 Gerador de Ícones PWA</h2>
+  <p>Clique nos botões abaixo para baixar os ícones e salve-os na pasta <strong>icons/</strong></p>
+  <button class="btn" onclick="gerar(192)">⬇️ Baixar icon-192.png</button>
+  <button class="btn" onclick="gerar(512)">⬇️ Baixar icon-512.png</button>
+  <canvas id="cv"></canvas>
+
+  <script>
+    function gerar(size) {
+      const cv = document.getElementById('cv');
+      cv.width = size;
+      cv.height = size;
+      const ctx = cv.getContext('2d');
+      const r = size / 512;
+
+      // Fundo
+      ctx.fillStyle = '#0d1a1a';
+      roundRect(ctx, 0, 0, size, size, 96 * r);
+      ctx.fill();
+
+      // Círculos de fundo
+      circle(ctx, 256*r, 256*r, 200*r, 'rgba(0,191,191,0.15)');
+      circle(ctx, 256*r, 256*r, 160*r, 'rgba(0,191,191,0.2)');
+
+      // Cabeça
+      circle(ctx, 256*r, 270*r, 130*r, '#00a3a3');
+
+      // Orelhas externas
+      tri(ctx, [[150,175],[120,90],[210,155]], '#00a3a3', r);
+      tri(ctx, [[362,175],[392,90],[302,155]], '#00a3a3', r);
+      // Orelhas internas
+      tri(ctx, [[155,170],[135,110],[200,158]], '#007070', r);
+      tri(ctx, [[357,170],[377,110],[312,158]], '#007070', r);
+
+      // Olhos
+      ellipse(ctx, 210*r, 255*r, 28*r, 32*r, '#0d1a1a');
+      ellipse(ctx, 302*r, 255*r, 28*r, 32*r, '#0d1a1a');
+      // Brilho
+      circle(ctx, 220*r, 245*r, 8*r, 'rgba(255,255,255,0.9)');
+      circle(ctx, 312*r, 245*r, 8*r, 'rgba(255,255,255,0.9)');
+
+      // Nariz
+      ellipse(ctx, 256*r, 295*r, 14*r, 10*r, '#005f5f');
+
+      // Bigodes
+      line(ctx, 150*r,290*r, 235*r,300*r, '#003c3c', 4*r);
+      line(ctx, 145*r,308*r, 232*r,308*r, '#003c3c', 4*r);
+      line(ctx, 362*r,290*r, 277*r,300*r, '#003c3c', 4*r);
+      line(ctx, 367*r,308*r, 280*r,308*r, '#003c3c', 4*r);
+
+      // Boca
+      ctx.beginPath();
+      ctx.moveTo(243*r, 310*r);
+      ctx.quadraticCurveTo(256*r, 328*r, 269*r, 310*r);
+      ctx.strokeStyle = '#003c3c';
+      ctx.lineWidth = 4*r;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Novelo emoji
+      ctx.font = `${40*r}px serif`;
+      ctx.textAlign = 'center';
+      ctx.globalAlpha = 0.8;
+      ctx.fillText('🧶', 256*r, 432*r);
+      ctx.globalAlpha = 1;
+
+      // Download
+      const a = document.createElement('a');
+      a.download = `icon-${size}.png`;
+      a.href = cv.toDataURL('image/png');
+      a.click();
+    }
+
+    function roundRect(ctx, x,y,w,h,rad) {
+      ctx.beginPath();
+      ctx.moveTo(x+rad, y);
+      ctx.lineTo(x+w-rad, y);
+      ctx.arcTo(x+w,y, x+w,y+h, rad);
+      ctx.lineTo(x+w, y+h-rad);
+      ctx.arcTo(x+w,y+h, x,y+h, rad);
+      ctx.lineTo(x+rad, y+h);
+      ctx.arcTo(x,y+h, x,y, rad);
+      ctx.lineTo(x, y+rad);
+      ctx.arcTo(x,y, x+w,y, rad);
+      ctx.closePath();
+    }
+    function circle(ctx,x,y,r,fill) {
+      ctx.beginPath(); ctx.arc(x,y,r,0,Math.PI*2);
+      ctx.fillStyle=fill; ctx.fill();
+    }
+    function ellipse(ctx,x,y,rx,ry,fill) {
+      ctx.beginPath(); ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);
+      ctx.fillStyle=fill; ctx.fill();
+    }
+    function tri(ctx,pts,fill,r) {
+      ctx.beginPath();
+      ctx.moveTo(pts[0][0]*r, pts[0][1]*r);
+      pts.slice(1).forEach(p => ctx.lineTo(p[0]*r, p[1]*r));
+      ctx.closePath(); ctx.fillStyle=fill; ctx.fill();
+    }
+    function line(ctx,x1,y1,x2,y2,color,w) {
+      ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2);
+      ctx.strokeStyle=color; ctx.lineWidth=w; ctx.lineCap='round'; ctx.stroke();
+    }
+  </script>
+</body>
+</html>
